@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flores Amarillas | Nuestro Primer Beso</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sky-layer" aria-hidden="true"></div>
+    <div class="petals" id="petals" aria-hidden="true"></div>
+
+    <main class="card">
+      <p class="eyebrow">Flores amarillas para nosotros</p>
+      <h1>Desde el 29 de diciembre de 2025</h1>
+      <p class="subtitle">Hasta hoy, 21 de marzo de 2026.</p>
+      <p class="subtitle">Esta es la fecha de nuestro primer beso.</p>
+      <p class="subtitle">Y espero que  nunca se acaben.</p>
+
+
+      <figure class="bouquet-wrap" aria-label="Nuestro ramo de flores amarillas">
+        <img
+          class="bouquet-image"
+          src="assets/ramo-flores.svg"
+          alt="Ramo de flores amarillas"
+        />
+      </figure>
+
+      <section class="counter" aria-label="Conteo en tiempo real">
+        <div class="unit">
+          <span id="days" class="value">0</span>
+          <span class="label">Dias</span>
+        </div>
+        <div class="unit">
+          <span id="hours" class="value">00</span>
+          <span class="label">Horas</span>
+        </div>
+        <div class="unit">
+          <span id="minutes" class="value">00</span>
+          <span class="label">Minutos</span>
+        </div>
+        <div class="unit">
+          <span id="seconds" class="value">00</span>
+          <span class="label">Segundos</span>
+        </div>
+      </section>
+
+      <p class="footnote" id="liveDate">Actualizando...</p>
+
+      <section class="garden" aria-label="Flores amarillas decorativas" id="garden"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

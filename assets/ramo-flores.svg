@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Ramo de flores amarillas</title>
+  <desc id="desc">Ilustracion de un ramo de flores amarillas con papel y detalle de corazon.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ece7b7" />
+      <stop offset="100%" stop-color="#f2c67b" />
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#5b4200" opacity="0.6" />
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="450" fill="url(#bg)" />
+
+  <g transform="translate(400 212)">
+    <g transform="translate(-115 -78)">
+      <circle r="67" fill="#ffd316" />
+      <circle r="42" fill="#f8c40f" />
+      <circle r="24" fill="url(#dots)" />
+    </g>
+
+    <g transform="translate(0 -98)">
+      <circle r="74" fill="#ffd316" />
+      <circle r="46" fill="#f8c40f" />
+      <circle r="26" fill="url(#dots)" />
+    </g>
+
+    <g transform="translate(112 -78)">
+      <circle r="67" fill="#ffd316" />
+      <circle r="42" fill="#f8c40f" />
+      <circle r="24" fill="url(#dots)" />
+    </g>
+
+    <rect x="-32" y="-56" width="64" height="38" rx="8" fill="#fff8dd" />
+    <path d="M0 -28c-7-12-22-5-18 8 3 9 18 18 18 18s15-9 18-18c4-13-11-20-18-8z" fill="#f5b300" />
+
+    <path d="M-128 -34h256l-48 210H-80z" fill="#c7a681" />
+    <circle cx="0" cy="84" r="28" fill="#f1f3f3" />
+
+    <path d="M-2 176c4 18 2 35-2 46" stroke="#5f7828" stroke-width="8" stroke-linecap="round" fill="none" />
+    <path d="M10 176c-5 15-5 30 2 44" stroke="#6c8730" stroke-width="8" stroke-linecap="round" fill="none" />
+  </g>
+</svg>
